@@ -9,7 +9,7 @@ This project is a backend application developed using Node.js and Express.js. It
 
 The project demonstrates MVC architecture, modular routing, CRUD operations, middleware, and error handling.
 
-## 2. Technologies
+## 2. Used technologies
 
 - Node.js
 - Express.js
@@ -46,8 +46,6 @@ The project demonstrates MVC architecture, modular routing, CRUD operations, mid
 8. Tested the endpoints using Postman.
 
 ## 6. Postman Testing
-
-Screenshots of the following tests:
 
 - GET all profiles
 <img width="569" height="696" alt="Screenshot 2026-12-23 at 22 50 33" src="https://github.com/user-attachments/assets/92c0f936-ea15-442b-b529-2ed2fa48f0ae" />
